@@ -1,0 +1,171 @@
+<!-- Extra scenery in the same coordinate system as the original illustration.
+     Its lower edge falls at y=306. Overlap the last few pixels behind it. -->
+<g id="winter" pointer-events="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="upper-blue" x2="0" y2="1">
+      <stop stop-color="#0b1940"/><stop offset=".45" stop-color="#132964"/><stop offset="1" stop-color="#233d87"/>
+    </linearGradient>
+    <linearGradient id="snow-blue" x2="0" y2="1">
+      <stop stop-color="#c8e0ff"/><stop offset=".34" stop-color="#abc9fc"/><stop offset=".78" stop-color="#89a9e9"/><stop offset="1" stop-color="#7595d7"/>
+    </linearGradient>
+    <g id="sky-spark">
+      <path d="M-1.1-1.4 Q-.1-4 .1-7 .6-2.1 1.6-1.2 L6 .1 1.3 1 Q.3 4 .1 7 L-1 1.6 -5.6 0Z" fill="#ffeb87"/>
+      <path d="M-1.1-.3 .1-2.8 1.6.3 .1 2.5Z" fill="#ffffea"/>
+    </g>
+    <g id="stone">
+      <path fill="#101c3f" d="M1 0 Q5-1 23 .1 26 2.7 24.4 9.8 20 12.7 1.4 10.3-1.5 7.1 1 0Z"/>
+      <path fill="#667bbc" d="M1.8 1.1 22 1.8Q24 3.2 23 8.6 19.5 10.7 2 9.2 .1 6.4 1.8 1.1Z"/>
+      <path fill="#798bbf" d="M2.3 2 17 2.6 5.6 3.4 2.2 7.9Z"/>
+      <path fill="#101c3f" d="M17.3 7.6 22 6.8 20.5 8.1Z"/>
+    </g>
+    <g id="paw">
+      <path d="M-4-3Q-2-6 1-5.7 5-5.2 4.2-1.2 3 5 .3 5-3 4-4-3Z" fill="#789adb"/>
+      <path d="M-3.8-2Q-2.7 2 .5 3 2.9 2.7 4-.5 3.1 5.2-.2 5.6-3.8 4-3.8-2Z" fill="#ecf8ff"/>
+    </g>
+    <g id="snowcap">
+      <path fill="#101c3f" d="M1 7 Q-1 2 5-1 12-5 23-4 26-8 36-7 43-7 47-4 57-5 60-3 68-5 74 0 79 1 78 5 76 9 69 7 L67 13 64.5 7 61 8 59 17 56 7 Q48 6 39 7 L35 13 33 7 Q18 5 12 7L8 11 7 7 Q4 9 1 7Z"/>
+      <path fill="#bdd8fc" d="M2 5Q1 2 7 .1 12-3 24-2 30-9 46-3L61-2Q70-4 76 2 79 7 68 5L67 10 65 5.4 60 6 59 13 57 5.2 38.1 5.7 35 10 34 5Q21 4 10 6L8 8 7 5Q4 7 2 5Z"/>
+      <path fill="#f1f9ff" d="M2 3 Q4-2 24-2 34-10 47-3 57-4 62-2 72-4 76 2 72 0 63 1 58 3 55 1 44-1 43 1 35-2 26 1 18-.8 10 2Z"/>
+    </g>
+  </defs>
+
+  <!-- The star field keeps going beyond the tallest phone viewport. -->
+  <path fill="#0b1940" d="M-50-6000H550V-590H-50Z"/>
+  <path fill="url(#upper-blue)" d="M-50-600H550V-4H-50Z"/>
+  <g id="sky-stars"></g>
+  <path fill="#233d87" d="M-10-5H510V440H-10Z"/>
+
+  <!-- Back snowbank beyond the two outside walls. -->
+  <path fill="#99b4ef" d="M-30 376 Q0 352 38 367 L448 379Q493 352 533 364V530H-30Z"/>
+  <path fill="#dcebff" d="M-30 368 Q5 342 40 368L458 373Q495 344 535 364L535 374Q502 366 467 388L35 381Q-9 365-30 382Z"/>
+
+  <!-- Two adjoining walls. The dark silhouettes provide the uneven ink line. -->
+  <path fill="#101c3f" d="M13 303L109 302 468 303Q471 321 468 367L471 426 9 429 Q9 383 12 354Z"/>
+  <path fill="#5c79c9" d="M14.7 303L108 303 107 377 110 422 12 426Q16 405 14 378Z"/>
+  <path fill="#506bb2" d="M15 312Q29 309 41 313L76 310 106 313 108 422 13 423Z"/>
+  <path fill="#5c79c9" d="M109.8 303L467 303 466 344 468 413 110 421Q112 360 109.8 303"/>
+  <path fill="#506bb2" d="M109.8 305L128 306 125 334Q116 340 125 352L120 381 135 413 110 417Z"/>
+  <path fill="#5972c2" d="M128 351Q135 330 146 341L178 362 208 351Q215 355 221 368L273 368 288 356 285 404 129 403Q116 385 128 351M351 308L365 304 365 323Q364 341 380 349 408 360 442 345L467 330 467 418 347 421Z"/>
+  <path fill="#506bb2" d="M111 390Q125 375 139 389L142 399Q170 394 179 398 188 381 206 388 224 365 239 372 252 367 264 376 281 359 302 372L347 355Q372 359 371 381 396 370 408 381 421 362 443 369L445 390 465 386 467 420 111 420Z"/>
+  <path fill="#101c3f" d="M108 302L109.7 302Q110 333 111.4 346L111.2 368Q110 383 113.5 408L109 409 107.7 342Z"/>
+  <path fill="#7181bc" stroke="#101c3f" stroke-width="1.5" d="M110.4 305L127 305Q130 314 124 316L110 315M110 317Q126 316 121 328L111 329"/>
+  <use href="#stone" transform="translate(111 330) scale(.89 1) rotate(-3)"/>
+  <use href="#stone" transform="translate(113 343) scale(.59 1.1) rotate(4)"/>
+  <use href="#stone" transform="translate(112 356) scale(.97 1)"/>
+  <use href="#stone" transform="translate(112 370) scale(.74 .9)"/>
+  <use href="#stone" transform="translate(112 382) scale(1.18 1.1) rotate(-3)"/>
+  <use href="#stone" transform="translate(249 310) scale(1.04 .8) rotate(4)"/>
+  <use href="#stone" transform="translate(264 322) scale(.89 1) rotate(-4)"/>
+  <use href="#stone" transform="translate(242 335) scale(1.28 .9) rotate(-2)"/>
+  <use href="#stone" transform="translate(260 346) scale(.94 .8)"/>
+  <use href="#stone" transform="translate(194 374) scale(.82 .92) rotate(3)"/>
+  <use href="#stone" transform="translate(213 382) scale(1.1 .8) rotate(-5)"/>
+  <use href="#stone" transform="translate(446 308) scale(.96 .95) rotate(6)"/>
+  <use href="#stone" transform="translate(452 322) scale(.75 1.12) rotate(-9)"/>
+  <use href="#stone" transform="translate(444 335) scale(1 .89)"/>
+  <use href="#stone" transform="translate(364 366) scale(1.14 .9) rotate(-3)"/>
+  <use href="#stone" transform="translate(383 378) scale(.93 .87) rotate(5)"/>
+  <path fill="#1a3261" d="M138 321l8 2-5-.2-3-1M140 325l3 .8-2 1.4M239 361l8 2-7-.5M241 364l3 .6-2 1M252 366l5-1-4 2M397 361l7 1-5 .7M400 365l4 .8-2 1M138 368l13-1-5 2M147 373l6 .2-5 1.5M223 311l13 2-8 .5"/>
+  <!-- Left sash with two slightly crooked panes. -->
+  <path fill="#506bb2" d="M228 301H238L234 336Q243 341 234 355L168 351 156 338 169 323Z"/>
+  <path fill="#101c3f" d="M161.9 303L232.3 303Q229 321 228 339L161 340Z"/>
+  <path fill="#616b9b" d="M164.6 303L229.5 303 225.2 335.4 164 336Z"/>
+  <path fill="#101c3f" d="M172 303H194.8L193 329.7Q177 331 171.9 328.8ZM199.9 303H222.9Q222 314 219 329L197 330.4Z"/>
+  <path fill="#000033" d="M175.1 303H192.1L190.3 327 174 326.3ZM204 303H220.8L216.4 326.9 200.3 327.1Z"/>
+  <path fill="#5c79c9" d="M204 303L206 305.7 201 320 202 309M186 327l4-8-.5 8Z"/>
+  <path fill="#101c3f" d="M155 338Q169 334 208 336L232.5 333Q237 340 234 346L155 349Q152 346 155 338Z"/>
+  <path fill="#426e9f" d="M157 338L231 335 233 344 157 346Z"/>
+  <path fill="#101c3f" d="M222 341l7 1-3 1-5-.5M163 343l5 1-3 1Z"/>
+  <use href="#snowcap" transform="translate(155 333) rotate(-1) scale(1.04 .93)"/>
+  <!-- Right sash and sill. -->
+  <path fill="#506bb2" d="M373 303H446Q443 327 444 341L436 357 371 354 366 347Z"/>
+  <path fill="#101c3f" d="M373.5 303L438 303 439 344Q405 342 371.1 345Z"/>
+  <path fill="#616b9b" d="M376.9 303L435.8 303 435.2 340.1 375 339Z"/>
+  <path fill="#101c3f" d="M381.3 303L407 303 406.6 335 380.6 333.6ZM410.7 302L429.8 303 430 334.5 410 334Z"/>
+  <path fill="#000033" d="M384.5 303L403.1 303 404 331.6 383 330.2ZM414.4 303L426 303 427.1 331 413.5 331Z"/>
+  <path fill="#5c6eba" d="M383.8 330.6L384.8 321.1 388 331ZM426.2 310L427.2 331 420.4 331Z"/>
+  <path fill="#101c3f" d="M366 337Q397 339 443.2 337L444 351Q406 349 365.5 351Z"/>
+  <path fill="#3e6496" d="M368 339L441 339 441 348 367 348Z"/>
+  <path fill="#101c3f" d="M372 343l9 1-6 .9M431 345l8-1-3 2Z"/>
+  <use href="#snowcap" transform="translate(365 334) scale(1.02 1)"/>
+  <!-- The central stack continues through the ground floor. -->
+  <path fill="#101c3f" d="M289.4 303L357.8 303Q359 369 363 417L286 418Q290 355 289.4 303Z"/>
+  <path fill="#5c6eba" d="M291.8 303L355.8 303Q357 361 359.5 415L289 415Q293 351 291.8 303Z"/>
+  <path fill="#7181bc" stroke="#101c3f" stroke-width="1.4" d="M292 300Q302 302 296 312L292 314M305 302Q305 319 318.5 318 330 318 332.4 302M340 303Q345 312 356 311"/>
+  <path fill="#7181bc" stroke="#101c3f" stroke-width="1.8" d="M292 319 Q308 312 315 327 315 339 292 343M355 314Q340 310 337 326 337.5 336 356 337M322 328Q320 317 328 318 335 317 334 327 331 334 322 328ZM292 347Q305 336 320 347 326 356 313 364 307 369 291 370M356 343Q340 331 328 345 319 361 340 363L357 361M290 377Q302 372 307 380 314 391 290 395M318 373Q337 359 348 372 353 391 332 393 303 393 318 373M358 366Q346 369 355 385L359 386M291 399Q314 381 324 400L327 412 289 416M360 391Q341 383 332 402L335 414 360 413"/>
+  <path fill="#798bbf" d="M294 321Q307 316 313 327L304 324 296 331 294 328M340 327Q344 311 354 315L354 320 345 322M298 347Q313 341 319 350L303 349 296 354M330 347Q339 336 354 344L344 344 332 352M318 378Q335 362 346 374L332 372 321 383M295 382L302 377 294 379Z"/>
+  <path fill="#101c3f" d="M295 325l7-2-4 3M296 328l5-1-3 2M349 330l5 1-4 1M311 354l6-2-5 4M329 353l6 2-4 .5M304 382l-7 2 5-3M323 378l5-2-3 3M326 381l6-2-3 2Z"/>
+  <!-- Drainpipe with a short flared spout. -->
+  <path fill="#101c3f" d="M467 302L480 302 476 337 478 356 476 377Q478 390 492 387L493 401Q460 408 463 377L464 354 462 333Z"/>
+  <path fill="#4d6062" d="M470.6 302L476 302 473.4 337 475 357 473.3 379Q477 393 489 390L491 399Q464 401 466 378L467 354 464.8 335Z"/>
+  <path fill="#5a7174" d="M475 310L472 337 473 357 470 361 469 337M471 379Q475 395 489 393L490 397Q472 396 471 379Z"/>
+  <path fill="#101c3f" d="M462 336L474 332 476 335 461 338ZM462 364L478 367 477 370 462 368Z"/>
+  <!-- Small entry on the lower roof, with a lamp and a wreath. -->
+  <path fill="#101c3f" d="M26 327L94 322 96 421 25 422Z"/>
+  <path fill="#3e6496" d="M29 329L91 327 93 421 28 421Z"/>
+  <path fill="#101c3f" d="M35 334L84 331 87 414 33 415Z"/>
+  <path fill="#6b3c4b" d="M37 336L82 334 84 411 36 412Z"/>
+  <path fill="#824a5d" d="M39 338L48 337 46 409 38 409M51 337L61 336 60 411 49 409M62 336L72 335 73 412 63 410M74 336H80L82 410 76 411Z"/>
+  <path fill="#101c3f" d="M22 319Q66 315 98 318L100 328Q57 326 21 333Z"/>
+  <path fill="#426e9f" d="M24 320L96 319 97 325 24 330Z"/>
+  <use href="#snowcap" transform="translate(20 314) scale(1.03 1)"/>
+  <path fill="#101c3f" d="M45 337L74 336 75 351 45 352Z"/>
+  <path fill="#ffcc55" d="M47 339L58 338.8V349L47 350ZM61 338L72 337.8V349H61Z"/>
+  <path fill="#ffe88a" d="M47 339L58 339 48 348M62 338L72 338 62 345Z"/>
+  <circle cx="76" cy="386" r="3.5" fill="#f7b637" stroke="#101c3f" stroke-width="1.8"/>
+  <g transform="translate(60 370) rotate(-7)">
+    <path d="M0-12C-12-14-16-3-12 7 -5 18 11 13 12 4Q16-9 0-12Z" stroke="#101c3f" stroke-width="10" fill="none"/>
+    <path d="M0-12C-12-14-16-3-12 7 -5 18 11 13 12 4Q16-9 0-12Z" stroke="#236452" stroke-width="7" fill="none"/>
+    <path fill="#528665" d="M-13-10L-14-2-10-6-7-4-7-10M6 8L13 6 9 12 7 11 3 13ZM-11 5L-10 9-4 12-4 9Z"/>
+    <path fill="#d12835" stroke="#101c3f" stroke-width="1.2" d="M-1-14Q-11-21-9-12L-7-9-1-12-6-5-2-6 1-10 4-4 6-7 4-11Q12-7 10-15L8-18 1-15Z"/>
+    <circle cx="-11" cy="3" r="2.4" fill="#ed4241"/><circle cx="11" cy="-3" r="2" fill="#f54845"/>
+    <circle cx="1" cy="12" r="2.4" fill="#f4c448"/>
+  </g>
+  <!-- A small spruce at the right end of the house, weighed down by snow. -->
+  <g transform="translate(445 329) rotate(4)">
+    <path fill="#101c3f" d="M-4 92L-3 73 -30 75Q-23 66-21 58L-32 59 Q-18 45-15 33L-21 35Q-6 17-1 0L1-1Q12 23 21 27L15 28Q19 41 29 47L22 48Q28 58 36 68L13 70 8 68 5 91Z"/>
+    <path fill="#356779" d="M0 6Q5 20 14 26L10 25Q12 38 23 46L17 44 31 66 12 66 2 64-24 70-17 56-26 57-10 30-14 30Z"/>
+    <path fill="#25455d" d="M-20 67L-7 51-19 53-12 42 -4 38-8 46Q15 46 18 58L13 55 16 62 2 59-11 65-9 60Z"/>
+    <path fill="#cfe4fc" stroke="#101c3f" stroke-width="1.3" d="M-21 31Q-11 18-9 12-7 7-4 8-2-2 1-1 7 0 8 11 14 13 14 17L23 25Q22 32 12 27L3 20Q3 28-4 23L-12 30Q-21 37-21 31Z"/>
+    <path fill="#f4fbff" d="M-19 30L-9 14Q-4 6-3 11L-1 2Q5-3 7 11L10 16 3 14-2 17-5 15-11 24Z"/>
+    <path stroke="#101c3f" stroke-width="1.5" fill="#c9defb" d="M-31 56Q-24 47-17 35-10 29-9 36L-14 43Q2 30 2 40L-6 48Q-21 58-28 59ZM6 34Q7 29 14 34L20 39Q33 45 28 49L19 47 11 41Q7 43 6 34ZM-31 72Q-26 60-16 61-8 57-4 61L-5 66-17 70Q-31 79-31 72ZM8 56Q13 50 17 56L27 60Q32 54 37 68 31 73 22 67 5 65 8 56Z"/>
+    <path fill="#f3f9ff" d="M-27 53Q-15 29-10 36L-16 46ZM9 34L26 45Q14 43 9 34M-25 68Q-14 59-6 62L-15 64ZM10 58Q15 54 24 62Z"/>
+  </g>
+
+  <!-- Ground and wind-sculpted drifts, tucked against the base of the house. -->
+  <path fill="#7494d3" d="M-30 406H530V5000H-30Z"/>
+  <path fill="url(#snow-blue)" d="M-18 410H519V665H-18Z"/>
+  <path fill="#101c3f" d="M-12 388Q12 387 20 402 33 398 40 409L79 407Q89 393 113 396 128 380 146 387 164 375 181 386 199 382 208 393 218 385 229 388 246 371 266 388 286 381 306 394 333 389 346 398 375 379 399 385 426 373 437 391 459 387 469 400 490 391 520 394L520 425H-12Z"/>
+  <path fill="#c1d9fa" d="M-10 390Q12 389 20 405 31 399 40 410L80 408Q88 395 114 398 128 383 146 389 164 377 181 388 197 383 207 395 216 388 231 390 246 374 265 390 287 382 305 396 329 390 346 400 375 382 400 387 425 375 436 393 458 388 468 402 492 394 520 396L520 429H-10Z"/>
+  <path fill="#eaf5ff" d="M-10 390 Q12 389 20 405 27 400 37 408L17 406 4 399-11 398M82 406Q99 393 114 398 131 383 146 389 161 379 181 388 199 384 206 395L184 393 177 391 164 392 151 395 137 394 118 402 109 401ZM209 395Q217 388 231 390 246 374 265 390 281 382 304 395 295 391 267 396 244 386 230 396ZM348 399Q374 382 400 387 423 375 436 393 447 387 457 394 441 392 432 398L421 394Q409 389 395 394 373 393 348 399ZM472 403Q488 394 520 396L520 409Q483 398 472 403Z"/>
+  <path fill="#879ed7" d="M-8 397 Q19 407 34 411 52 403 81 408L105 410Q131 399 154 399L191 401Q173 403 160 407 193 407 220 411L249 417 122 423 44 432-5 429ZM239 405Q251 396 267 399 275 394 301 399L332 399Q348 403 361 400L374 398Q358 410 336 410L289 413ZM387 406L419 399Q445 405 463 404L510 409 517 421 376 426Z"/>
+  <path fill="#758dd0" stroke="#243764" stroke-width="1.4" d="M26 408Q55 404 91 405L96 414Q65 412 26 417ZM20 416Q54 411 97 412L103 422 19 426Z"/>
+  <path fill="#dcebff" d="M25 412Q31 405 60 407L78 406Q74 408 32 411ZM24 417L80 414Q105 409 100 418L95 416 53 417 37 421Z"/>
+  <path fill="#9db8ef" d="M-8 423Q36 415 66 427L125 422Q172 411 213 420 261 419 279 416 312 410 355 416 415 398 513 414L516 447H-7Z"/>
+  <path fill="#cde2ff" d="M-10 421Q20 413 46 425L83 429Q98 421 161 417L199 419Q212 413 241 414L294 411Q344 415 365 407L413 399Q479 408 512 392V452H-12Z"/>
+  <path fill="#e8f4ff" d="M-8 423Q23 411 49 426L13 423 0 428ZM83 429Q117 415 179 417L201 420 159 421 122 423ZM181 424Q209 413 250 415L269 413 300 414 287 417Q252 422 233 419ZM310 415Q336 415 365 407L413 399Q478 406 513 392L510 399 474 407 424 409Q388 405 368 414Z"/>
+  <path fill="#aecbfa" d="M-10 440Q38 423 76 432L32 434 2 444M112 438Q176 415 214 428L159 425ZM268 433Q326 415 369 423L422 431 365 428 350 431 308 429ZM424 416L465 413 478 414 512 405 512 438 489 428 500 424 476 421Z"/>
+  <path fill="#cde2ff" d="M-12 449H512V470Q425 435 359 451 293 465 268 459 230 451 178 463L97 477Q50 451-12 466Z"/>
+  <!-- A pair of footsteps leads to the warm window. -->
+  <g opacity=".87">
+    <use href="#paw" transform="translate(64 426) rotate(-21) scale(.79)"/>
+    <use href="#paw" transform="translate(79 433) rotate(-13) scale(.86)"/>
+    <use href="#paw" transform="translate(73 447) rotate(-28)"/>
+    <use href="#paw" transform="translate(94 450) rotate(-33)"/>
+    <use href="#paw" transform="translate(98 470) rotate(-38) scale(1.12)"/>
+    <use href="#paw" transform="translate(122 475) rotate(-43) scale(1.18)"/>
+    <use href="#paw" transform="translate(132 498) rotate(-49) scale(1.25)"/>
+    <use href="#paw" transform="translate(163 504) rotate(-35) scale(1.35)"/>
+    <use href="#paw" transform="translate(171 531) rotate(-44) scale(1.5)"/>
+    <use href="#paw" transform="translate(207 543) rotate(-34) scale(1.56)"/>
+    <use href="#paw" transform="translate(217 583) rotate(-31) scale(1.8)"/>
+  </g>
+  <path fill="#e0f1ff" d="M137 456L167 449 179 450 188 447 209 450 170 452ZM238 432L241 431 246 433 251 431 255 434ZM359 438Q453 409 523 440L516 455Q468 432 447 436L430 435Q410 430 359 438ZM-16 481Q30 464 81 478L65 477 69 480 32 475ZM211 494Q284 458 406 467L433 470Q346 463 296 479L348 477 326 481ZM412 521Q447 485 511 495L522 512Q443 490 412 521Z"/>
+  <path fill="#819fde" d="M17 438l13 1-4 1M185 438l17-1-4 2M219 404l14 1-8 1M318 441l38-2-12 3M291 486l43-2-18 4M416 466l25-2-9 4M23 517l76-4-23 6M242 550q35-29 152-22l-54 2M406 538l59-11 12 2-42 5"/>
+  <g fill="#f6fbff">
+    <path d="M100 399l1 4 4 1-4 1-1 4-1-4-4-1 4-1ZM186 407l1 4 5 1-5 1-1 4-1-4-4-1 4-1ZM372 425l1.5 5 5 1.5-5 1-1.5 6-1.5-6-5-1 5-1.5ZM460 408l1 3 3 1-3 1-1 4-1-4-4-1 4-1ZM267 456l1 6 6 1-6 1-1 6-1-6-6-1 6-1Z"/>
+    <ellipse cx="137" cy="433" rx="2" ry="1.6"/><circle cx="145" cy="431" r="1.2"/>
+    <circle cx="330" cy="405" r="1.6"/><circle cx="334" cy="403" r=".9"/>
+    <circle cx="418" cy="479" r="2"/><circle cx="425" cy="481" r="1.4"/>
+  </g>
+</g>

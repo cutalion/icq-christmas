@@ -1,0 +1,16 @@
+{
+  "name": "ICQ · Merry Christmas!",
+  "short_name": "ICQ Christmas",
+  "description": "The ICQ holiday card from 2002. Tap Santa and the reindeer to mix your own Christmas tune.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#122961",
+  "background_color": "#122961",
+  "icons": [
+    {"src":"icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}

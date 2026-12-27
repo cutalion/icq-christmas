@@ -1,0 +1,24 @@
+{
+  "name": "icq-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Автономная HTML-версия музыкальной открытки ICQ 2002 года",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/serve.mjs",
+    "phone": "node tools/serve.mjs --phone",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:ui": "node tests/interface.mjs",
+    "test:beat": "node tests/beat.mjs",
+    "test:tabs": "node tests/background.mjs",
+    "test:autoplay": "node tests/autoplay.mjs",
+    "test:tg": "node tests/telegram.mjs",
+    "test:all": "npm test && npm run test:browser && npm run test:ui && npm run test:beat && npm run test:tabs && npm run test:autoplay && npm run test:solo",
+    "test:solo": "node tests/solo.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

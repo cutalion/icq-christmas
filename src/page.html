@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#122961">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ICQ Christmas">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="The original 2002 ICQ holiday card. Tap Santa and the reindeer to mix your own Christmas tune.">
+<title>ICQ · Merry Christmas!</title>
+<link rel="icon" type="image/svg+xml" href="__FAVICON__">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,__APPLE__">
+<!-- HOSTED -->
+<style>/* STYLE */</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-silent" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2.6v6h2.9l5.5 5zM16 9.5l5 5m0-5-5 5"/></symbol>
+    <symbol id="i-loud" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2.6v6h2.9l5.5 5zM15 8a5.5 5.5 0 0 1 0 8m3-11a9.5 9.5 0 0 1 0 14"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24"><path d="M4 4v6h6M4.6 9.5A8.1 8.1 0 1 1 5 16"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6.5 4 20 12 6.5 20Z" fill="currentColor"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 16.5V6L20 3.5V14M9 9.5 20 7"/><ellipse cx="6" cy="17.8" rx="3" ry="2.6" fill="currentColor"/><ellipse cx="17" cy="15.4" rx="3" ry="2.6" fill="currentColor"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5.5 12h13M12 5.5v13"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M3 8h5V3m8 0v5h5m0 8h-5v5m-8 0v-5H3"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></g></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 10V6.5A1.5 1.5 0 0 1 4.5 5H9m6 0h4.5A1.5 1.5 0 0 1 21 6.5V10m0 4v3.5a1.5 1.5 0 0 1-1.5 1.5H15m-6 0H4.5A1.5 1.5 0 0 1 3 17.5V14M8 12h8"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="6.9"/><path d="M16 16 21 21M7.2 10.3h6.2m-3.1-3.1v6.2"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M6.5 11H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-1.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  </defs>
+</svg>
+<div id="night" aria-hidden="true"></div>
+<main aria-label="ICQ musical holiday card">
+  <div id="mount">
+    <section id="board" aria-labelledby="title">
+      <header>
+        <h1 id="title" lang="en"><svg class="flower" aria-hidden="true" viewBox="-20 -22 42 44"><use href="#s48"/></svg>
+          <span class="icq">ICQ</span><span class="name">Merry Christmas!</span>
+        </h1>
+        <div class="buttons">
+          <button class="sound initial" id="audio" type="button" aria-pressed="false" title="Turn on sound (M)" aria-label="Turn on sound" aria-keyshortcuts="M">
+            <svg class="icon" aria-hidden="true"><use href="#i-silent"/></svg><span>Turn on sound</span>
+          </button>
+          <button id="pause" type="button" title="Pause (Space)" aria-label="Pause" aria-keyshortcuts="Space"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+          <button id="restart" type="button" title="Start over (R)" aria-label="Start over" aria-keyshortcuts="R"><svg class="icon" aria-hidden="true"><use href="#i-again"/></svg></button>
+        </div>
+      </header>
+      <div id="surface" role="group" aria-label="Santa and eight reindeer" aria-describedby="instructions">
+        <div id="pan-layer">
+        <svg id="scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" preserveAspectRatio="none"
+             fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+          <!-- ART -->
+          <!-- LETTERING -->
+          <!-- SCENERY -->
+          <g id="stage"></g>
+        </svg>
+        </div>
+        <small id="credit" lang="en">Copyright © 2002 ICQ Inc. All Rights Reserved</small>
+      </div>
+      <div id="resume-layer" hidden>
+        <button id="resume" type="button" aria-label="Resume" title="Resume">
+          <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+        </button>
+      </div>
+      <footer>
+        <div class="buttons">
+          <button class="ensemble" type="button" id="ensemble" aria-label="Play all" title="Play all (A)" aria-pressed="false" aria-keyshortcuts="A">
+            <svg class="icon" aria-hidden="true"><use href="#i-music"/></svg><span>Play all</span>
+          </button>
+          <span class="hint">Click Santa and the reindeer</span>
+        </div>
+        <div class="buttons">
+          <button id="share" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+          <label class="desktop-language">
+            <span id="language-code" aria-hidden="true">EN</span>
+            <select id="desktop-language"></select>
+          </label>
+          <div class="zoom" role="group" aria-label="Zoom">
+            <button id="minus" type="button" title="Zoom out (−)" aria-label="Zoom out" aria-keyshortcuts="-"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+            <button id="fit" type="button" title="Show the whole scene (0)" aria-label="Show the whole scene" aria-keyshortcuts="0">100%</button>
+            <button id="plus" type="button" title="Zoom in (+)" aria-label="Zoom in" aria-keyshortcuts="+"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          </div>
+          <button id="fullscreen" type="button" title="Full screen (F)" aria-label="Full screen" aria-keyshortcuts="F"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+        </div>
+      </footer>
+      <button type="button" id="restore" title="Exit full screen (Esc)" aria-label="Exit full screen">
+        <svg class="icon" aria-hidden="true"><use href="#i-shrink"/></svg>
+      </button>
+    </section>
+  </div>
+  <p id="instructions" class="sr-only">Tap a performer to start or stop their part. Drag to move the scene and pinch to zoom. Keys 1 to 9 select performers from left to right.</p>
+  <div id="mobile-ui">
+    <div id="rail" role="slider" tabindex="0" aria-label="Pan the scene" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <div id="scroll-track"><div id="thumb"></div></div>
+    </div>
+    <nav id="dock" aria-label="Game controls">
+      <button id="mobile-sound" type="button" aria-label="Turn on sound" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-silent"/></svg>
+      </button>
+      <button id="mobile-all" type="button" aria-label="Play all" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Play all</span>
+      </button>
+      <button id="overview" type="button" aria-label="Show everyone" title="Show everyone">
+        <svg class="icon" aria-hidden="true"><use href="#i-fit"/></svg>
+      </button>
+      <button id="more" type="button" aria-label="Menu" aria-haspopup="dialog" aria-controls="menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-dots"/></svg>
+      </button>
+    </nav>
+  </div>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <div class="sheet">
+      <div class="sheet-title">
+        <svg class="flower" aria-hidden="true" viewBox="-20 -22 42 44"><use href="#s48"/></svg>
+        <strong id="menu-label" lang="en">ICQ · Merry Christmas!</strong>
+        <button id="close" type="button" title="Close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <button id="mobile-pause" type="button"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>Pause</span></button>
+      <button id="mobile-restart" type="button"><svg class="icon" aria-hidden="true"><use href="#i-again"/></svg><span>Start over</span></button>
+      <button id="mobile-full" type="button"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg><span>Full screen</span></button>
+      <button id="mobile-share" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg><span>Share</span></button>
+      <label class="language-row"><span>Language</span><select id="language"></select></label>
+      <p>Tap Santa or a reindeer to start or stop their part. Drag to move the scene and pinch to zoom.</p>
+    </div>
+  </dialog>
+  <div id="status" aria-live="polite" class="sr-only"></div>
+</main>
+<noscript>Enable JavaScript to play this musical card.</noscript>
+<script id="samples" type="application/octet-stream">__PCM__</script>
+<script id="data" type="application/json">__SCENE__</script>
+<script>/* SCRIPT */</script>
+</body>
+</html>
