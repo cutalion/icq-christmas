@@ -1,60 +1,60 @@
-# Музыкальная открытка ICQ 2002 года
+# ICQ’s 2002 musical holiday card
 
-[Играть в браузере](https://xmas.ctln.pw/) · [Версия для Telegram](https://xmas.ctln.pw/tg/) · [QR-код сайта](preview/qr.png)
+[Play in your browser](https://xmas.ctln.pw/?lang=en) · [Play on Telegram](https://xmas.ctln.pw/tg/?lang=en) · [QR code](preview/qr.png) · [Русская версия](README.ru.md)
 
-Просто новогодний фан-проект для олдов, которые ещё помнят аську. Сам мессенджер ICQ закрылся 26 июня 2024 года. Открытка с поющими оленями осталась одним из тех маленьких поводов вспомнить, каким был интернет начала нулевых. [О закрытии ICQ](https://aif.ru/techno/apps/messendzher-icq-oficialno-zavershil-rabotu)
+A little New Year’s fan project for anyone who still remembers ICQ. The messenger shut down on June 26, 2024, and its singing reindeer are still a fun way to revisit the early-2000s web. [More on ICQ’s shutdown](https://www.straitstimes.com/tech/pioneering-internet-messenger-icq-shuts-after-28-years)
 
-Флеш-оригинал до сих пор можно встретить на сайтах, где его запускают через Ruffle. На таких сайтах часто много рекламы. Эта адаптация открывается прямо в современном браузере, поддерживает сенсорное управление и работает без рекламы и эмулятора Flash.
+You can still find the Flash original on sites that run it through Ruffle, often alongside a lot of ads. This adaptation runs directly in modern browsers, supports touch controls, and works without ads or a Flash emulator.
 
-![Запись открытки в браузере. Санта и олени танцуют на заснеженной крыше](preview/fan-project.gif)
+![The English version of the card in a browser. Santa and the reindeer dance on a snow-covered roof.](preview/fan-project-en.gif)
 
-[Скачать видео с музыкой](preview/fan-project.mp4?raw=true) · Запись настольной и мобильной версий с отдельной фонограммой.
+[Download the video with music](preview/fan-project-en.mp4?raw=true) · A recording of the desktop and mobile versions with a separate soundtrack.
 
-Создано с помощью **Astra 6.3**.
+Created with **Astra 6.3**.
 
-## Как играть
+## How to play
 
-- В начале играет Санта. Нажимайте на Санту и оленей, чтобы добавлять и убирать музыкальные партии. «Все вместе» включает весь ансамбль, повторное нажатие останавливает всех.
-- На телефоне сцена открывается в масштабе 100 %. Разведите два пальца для увеличения и перемещайте сцену одним пальцем. Можно воспользоваться лупой, полоской прокрутки или двойным нажатием на свободное место.
-- Под кнопкой «…» находятся пауза, перезапуск, выбор языка и полноэкранный режим. На сайте там же есть кнопка «Поделиться».
-- Звук включён по умолчанию. Если [браузер ограничивает автовоспроизведение](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay), первое обычное нажатие запускает звук. Кнопка выключения звука работает и до первого запуска.
-- Переключение вкладок сохраняет воспроизведение. Мобильная ОС или встроенный браузер могут сами приостановить вкладку в фоне.
+- Santa starts playing first. Tap Santa or a reindeer to turn their part on or off. **Play all** starts the whole band. Press it again to stop everyone.
+- On phones, the scene opens at 100% zoom. Pinch to zoom and drag with one finger to pan. You can also use the zoom control, the scrollbar, or double-tap an empty part of the scene.
+- Open the **…** menu to pause, start over, change the language, or enter full screen. The browser version of the card also has a share button there.
+- Sound is on by default. If your browser restricts autoplay, your first interaction starts the sound. You can mute the card before playback starts. [How browsers handle autoplay](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay)
+- Playback continues when you switch tabs. Your mobile OS or in-app browser may suspend the tab in the background.
 
-| Клавиша | Действие |
+| Key | Action |
 | --- | --- |
-| 1–9 | Включить или выключить персонажа слева направо |
-| A | Все вместе или стоп |
-| M | Звук |
-| Пробел | Пауза или продолжение |
-| R | Начать сначала |
-| F, Esc | Полный экран и выход из него |
-| +, −, 0 | Увеличить, уменьшить, вернуть общий вид |
-| Стрелки | Перемещать увеличенную сцену |
+| 1–9 | Toggle performers, from left to right |
+| A | Play all or stop all |
+| M | Toggle sound |
+| Space | Pause or resume |
+| R | Start over |
+| F, Esc | Enter or exit full screen |
+| +, −, 0 | Zoom in, zoom out, or reset the view |
+| Arrow keys | Pan the zoomed-in scene |
 
-Открытка выбирает первый поддерживаемый язык из настроек браузера. Доступны русский, английский и испанский. По умолчанию для остальных языков используется английский. Выбор в меню сохраняется в браузере. Для проверки можно открыть [RU](https://xmas.ctln.pw/?lang=ru), [EN](https://xmas.ctln.pw/?lang=en) или [ES](https://xmas.ctln.pw/?lang=es).
+The card uses the first supported language in your browser preferences. It supports Russian, English, and Spanish and falls back to English. The card saves your manual language choice in the browser. Try [RU](https://xmas.ctln.pw/?lang=ru), [EN](https://xmas.ctln.pw/?lang=en), or [ES](https://xmas.ctln.pw/?lang=es).
 
-## Звук и анимация
+## Sound and animation
 
-В полной локальной копии исходная открытка находится в `source/original.swf`. Из неё получены векторные рисунки, ключевые кадры и 12 звуков. Дом, снег и продолжение звёздного неба нарисованы в `src/winter.svg`. Подпись закреплена на стене вместе с цветком ICQ.
+In the full local copy, `source/original.swf` contains the original card. The adaptation uses vector artwork, keyframes, and 12 sounds extracted from it. The house, snow, and extended night sky are drawn in `src/winter.svg`. The original copyright notice sits on the wall beside the ICQ flower.
 
-В `src/score.js` хранится последовательность движений с частотой 24 кадра в секунду. Ритм задают общие часы Web Audio из `src/audio.js`. Танцоры слева попадают копытами в долю каждые девять кадров. В исходном цикле на четыре доли приходилось 37 кадров, здесь их 36.
+`src/score.js` defines the animation at 24 frames per second. The shared Web Audio clock in `src/audio.js` keeps it in time. The reindeer on the left tap their hooves on the beat every nine frames. A four-beat loop took 37 frames in the original and takes 36 here.
 
-Красноносый вступает со следующего цикла длиной 4,5 секунды, как предусмотрено кнопкой 313 в SWF. Крайний справа ждёт ближайшей своей очереди. Три из четырёх голосов животных состоят из двух звуков с интервалом в девять кадров (375 мс). Выключение оленя отменяет и оставшуюся часть голоса.
+The red-nosed reindeer joins at the start of the next 4.5-second cycle, matching button 313 in the SWF. The reindeer on the far right waits for its next cue. Three of the four animal calls use two sounds spaced nine frames (375 ms) apart. Turning a reindeer off cancels the rest of its call.
 
-## Сборка и проверка
+## Build and test
 
-На GitHub опубликованы код адаптации, документация и запись интерфейса. Для полной локальной сборки нужна локальная копия ресурсов открытки. В ней `assets/` содержит графику, данные сцены, звуки и иконки, а `telegram/` — обложки. Браузерная версия доступна по ссылке в начале README.
+GitHub hosts the adaptation code, documentation, and screen recordings. A full local build requires a local copy of the card assets. In that copy, `assets/` holds the graphics, scene data, sounds, and icons. `telegram/` holds the cover images. The browser version is linked at the top of this README.
 
-Если у вас есть полная локальная копия, для сборки нужен только Node.js. Проект проверен на Node.js 22.
+With the full local copy, you only need Node.js to build the project. It was tested with Node.js 22.
 
 ```sh
 npm run build
 npm start
 ```
 
-Команда сборки обновляет автономный `index.html`, сайт в `dist/` и вариант с Telegram SDK в `dist/tg/`. Готовый `index.html` можно перенести на другой компьютер и открыть напрямую без сервера и интернета. Локальная игра после запуска доступна на [127.0.0.1](http://127.0.0.1:8080/). Для проверки на телефоне в одной сети Wi-Fi можно запустить `npm run phone -- --minutes=30`. Сервер выведет временную ссылку и сохранит `phone-qr.png`, если установлена утилита `qrencode`.
+The build updates the standalone `index.html`, the website in `dist/`, and the Telegram SDK version in `dist/tg/`. You can copy the finished `index.html` to another computer and open it directly without a server or an internet connection. The local server is available at [127.0.0.1](http://127.0.0.1:8080/) after you start it. To test on a phone on the same Wi-Fi network, run `npm run phone -- --minutes=30`. The server prints a temporary URL and saves `phone-qr.png` if `qrencode` is installed.
 
-Для браузерных тестов установите зависимости и браузеры Playwright.
+Install the Playwright dependencies and browsers for browser testing.
 
 ```sh
 npm ci
@@ -62,7 +62,7 @@ npx playwright install chromium webkit firefox
 npm run test:all
 ```
 
-Быстрая проверка `npm test` собирает игру и запускает модульные тесты. В `npm run test:all` также входят жесты, языки, анимация, автовоспроизведение, работа в фоне и проверка фактических запусков звуков обоих солистов. Отдельно можно проверить опубликованную версию.
+For a quick check, `npm test` builds the card and runs the unit tests. `npm run test:all` also checks gestures, languages, animation, autoplay, background playback, and the actual sound cues for both soloists. You can also test the deployed version separately.
 
 ```sh
 npm run test:solo -- https://xmas.ctln.pw/
@@ -72,11 +72,11 @@ npm run test:tabs -- https://xmas.ctln.pw/
 npm run test:tg
 ```
 
-Последняя команда загружает официальный SDK со страницы `/tg/` и имитирует события приложения Telegram без учётной записи и отправки сообщений.
+The last command loads the official SDK from `/tg/` and simulates Telegram app events. It requires no account and sends no messages.
 
-## Повторное извлечение ресурсов
+## Rebuilding the assets
 
-Этот раздел нужен только для пересборки рисунков, звуков, надписей и обложек. Потребуются Java, JPEXS FFDec 26.6.0, FFmpeg, Python 3, FontTools, uharfbuzz, [Lobster Regular](https://github.com/google/fonts/tree/main/ofl/lobster) и Chromium из Playwright. Лицензия шрифта хранится в [assets/lettering-license.txt](assets/lettering-license.txt).
+This is only needed when rebuilding the artwork, sounds, lettering, or covers. You’ll need Java, JPEXS FFDec 26.6.0, FFmpeg, Python 3, FontTools, uharfbuzz, Chromium from Playwright, and [Lobster Regular](https://github.com/google/fonts/tree/main/ofl/lobster). The font license is in [assets/lettering-license.txt](assets/lettering-license.txt).
 
 ```sh
 python3 tools/extract.py --ffdec /path/to/ffdec.jar
@@ -86,16 +86,16 @@ node tools/telegram-media.mjs
 npm run build
 ```
 
-## Публикация
+## Deployment
 
-Для [проекта Netlify](https://app.netlify.com/projects/xmas-ctln) настроены команда `npm run build` и каталог `dist/`. На сервер следует загружать только содержимое `dist/`. При переносе на другой домен задайте `CARD_ORIGIN` перед сборкой, чтобы обновить адрес изображения в предпросмотре. Ссылка на бота находится в `src/platform.js`.
+The Netlify project uses `npm run build` and publishes `dist/`. Upload only the contents of `dist/` to the server. If you move to another domain, set `CARD_ORIGIN` before building so the share preview points to the right image. The bot link is in `src/platform.js`. [Netlify project](https://app.netlify.com/projects/xmas-ctln)
 
-[Настройка BotFather и обложки](telegram/metadata.md)
+[BotFather setup and cover images (in Russian)](telegram/metadata.md)
 
-## Авторство и лицензия
+## Credits and licensing
 
-Персонажи, графика, анимация и звук оригинальной сцены взяты из открытки ICQ 2002 года. Это неофициальный фан-проект. Актуальный правообладатель оригинальной открытки автору адаптации неизвестен. Сохранено уведомление из оригинала.
+The original scene’s characters, artwork, animation, and sound come from ICQ’s 2002 holiday card. This is an unofficial fan project. The current rights holder for the original card is unknown to the author of the adaptation. The original copyright notice is reproduced below.
 
 **Copyright © 2002 ICQ Inc. All Rights Reserved.**
 
-Общая лицензия для проекта не указана. Для шрифта Lobster действует его собственная лицензия. [Лицензия шрифта](assets/lettering-license.txt)
+This project has no general license. The Lobster font has its own license. [Font license](assets/lettering-license.txt)
