@@ -127,6 +127,7 @@ export class Artwork {
         backdrop.append(svg('use', {href: '#s'+layer.id, transform: layer.transform}));
       }
     }
+    stage.append(svg('use', {href:'#window-glow', 'pointer-events':'none', 'aria-hidden':'true'}));
 
     // There is one triangle player with an independently looping arm.
     const hand = svg('g', {id:'s179'});

@@ -6,7 +6,7 @@ A little New Year’s fan project for anyone who still remembers ICQ. The messen
 
 You can still find the Flash original on sites that run it through Ruffle, often alongside a lot of ads. This adaptation runs directly in modern browsers, supports touch controls, and works without ads or a Flash emulator.
 
-![The English version of the card in a browser. Santa and the reindeer dance on a snow-covered roof.](preview/fan-project-en.gif)
+![The English card on desktop and mobile. Santa and the reindeer dance above warmly lit windows.](preview/fan-project-en.gif)
 
 [Download the video with music](preview/fan-project-en.mp4?raw=true) · A recording of the desktop and mobile versions with a separate soundtrack.
 
